@@ -1,0 +1,19 @@
+﻿# Python / virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# R artifacts
+.Rhistory
+.RData
+.Rproj.user/
+
+# Raw data & large files (>100 MB GitHub limit)
+crc_baxter_results/
+*.csv
+*.tsv
+*.denovo
+*.txt
+!literature_review_notes.md
